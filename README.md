@@ -1,6 +1,6 @@
-# React Dashboard Layout (EduDash-inspired)
+# Sojh Teacher Dashboard
 
-This project reproduces the provided dashboard layout using React and CSS only (no chart libs). It uses Vite for a fast dev server.
+This project reproduces the teacher dashboard where they can track student's target process and take actions against them and share resources
 
 ## Run locally
 
@@ -18,12 +18,7 @@ npm run dev
 
 3. Open the URL printed in the terminal.
 
-## Structure
+## Future
+We are still working on the app. There will be more changes in the future
 
-- `src/App.jsx` – Page shell and dashboard grid
-- `src/components/Sidebar.jsx` – Left sidebar
-- `src/components/Topbar.jsx` – Top search and actions
-- `src/components/widgets/*` – Dashboard cards
-- `src/styles/index.css` – Theme and layout styles
-
-You can replace placeholder data in the widgets as needed or connect to real APIs.
+![img7](https://github.com/user-attachments/assets/3057503f-a6cf-42d5-b19c-ee2cb4597de2)
